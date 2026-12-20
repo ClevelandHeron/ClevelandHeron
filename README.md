@@ -1,16 +1,30 @@
-## Hi there 👋
+# Good evening, I'm ClevelandHeron ⌨️
 
-<!--
-**ClevelandHeron/ClevelandHeron** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Here for the commits. Site reliability engineer.
 
-Here are some ideas to get you started:
+I'm a site reliability engineer. Always be shipping. Writing from Padua Italy.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Off the clock
+
+- ⚡ I have a folder called misc that I never open.
+
+## Things I'm into
+
+- open source
+- developer tooling
+
+## Beyond code
+
+- Enjoys bug bounties
+- Always up for a good book recommendation
+
+## A few things about me
+
+- ⚡ Into rock climbing
+- 📍 Based in Padua Italy
+
+## Right now
+
+- 🧪 Exploring distributed systems
+- 🔨 Building a self-hosted dashboard
+- 📚 Learning Julia and Elixir
